@@ -7,7 +7,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Daily Tasks</title>
     <link rel="stylesheet" href="css/style.css">
-
 </head>
 
 <body>
@@ -19,101 +18,100 @@
 
 </html>
 
-<body>
+<p class="subtitle">Plan your day. Get things done.</p>
 
-    <h1>My Daily Tasks</h1>
-    <p>Organize your day and stay productive!</p>
+<h2>Add a New Task</h2>
 
-    <h2>Add a New Task</h2>
+<form class="task-form">
 
-    <form class="task-form">
+    <div class="form-group">
+        <label>Task Title</label>
+        <input type="text" placeholder="What do you need to do?">
+    </div>
 
-        <label>Task Title:</label>
-        <input type="text" placeholder="Enter your task">
-
-        <label>Due Date:</label>
+    <div class="form-group">
+        <label>Due Date</label>
         <input type="date">
+    </div>
 
-        <label>Priority:</label>
+    <div class="form-group">
+        <label>Priority</label>
         <select>
             <option>Low</option>
-            <option>Medium</option>
+            <option selected>Medium</option>
             <option>High</option>
         </select>
+    </div>
 
-        <button type="button">Add Task</button>
+    <button type="button" class="add-btn">+ Add Task</button>
 
-    </form>
+</form>
 
 <h2>My Tasks</h2>
 
 <div class="filters">
-
-    <button type="button">All</button>
-
+    <button type="button" class="active-filter">All Tasks</button>
     <button type="button">Active</button>
-
     <button type="button">Completed</button>
-
 </div>
+
+<h3>Your Daily To-Do List</h3>
 
 <div class="task-list">
 
-    <!-- Task 1 -->
-    <div>
+    <div class="task">
         <input type="checkbox">
-        <span>Complete HTML assignment</span>
-        <span>High Priority</span>
-        <span>Due: 30 December 2026</span>
-        <button type="button">Edit</button>
-        <button type="button">Delete</button>
-        <div class="task completed"></div>
+        <div class="task-info">
+            <span class="task-name">Complete HTML assignment</span>
+            <span class="due-date">Due: 30 December 2026</span>
+        </div>
+        <span class="priority high">High</span>
+        <button type="button" class="edit-btn">Edit</button>
+        <button type="button" class="delete-btn">Delete</button>
     </div>
 
-    <!-- Task 2 -->
-    <div>
+    <div class="task">
         <input type="checkbox">
-        <span>Study CSS</span>
-        <span>Medium Priority</span>
-        <span>Due: 31 December 2026</span>
-        <button type="button">Edit</button>
-        <button type="button">Delete</button>
-        <div class="task completed"></div>
-</div>
+        <div class="task-info">
+            <span class="task-name">Study CSS</span>
+            <span class="due-date">Due: 31 December 2026</span>
+        </div>
+        <span class="priority medium">Medium</span>
+        <button type="button" class="edit-btn">Edit</button>
+        <button type="button" class="delete-btn">Delete</button>
+    </div>
 
-    <!-- Task 3 -->
-    <div>
+    <div class="task completed">
         <input type="checkbox" checked>
-        <span>Read a book</span>
-        <span>Low Priority</span>
-        <span>Due: 29 December 2026</span>
-        <button type="button">Edit</button>
-        <button type="button">Delete</button>
-        <div class="task completed"></div>
-
-    <!-- Task 4 -->
-    <div>
-        <input type="checkbox">
-        <span>Practice JavaScript</span>
-        <span>High Priority</span>
-        <span>Due: 2 January 2027</span>
-        <button type="button">Edit</button>
-        <button type="button">Delete</button>
-        <div class="task completed"></div>
+        <div class="task-info">
+            <span class="task-name">Read a book</span>
+            <span class="due-date">Due: 29 December 2026</span>
+        </div>
+        <span class="priority low">Low</span>
+        <button type="button" class="edit-btn">Edit</button>
+        <button type="button" class="delete-btn">Delete</button>
     </div>
 
-    <!-- Task 5 -->
-    <div>
+    <div class="task">
         <input type="checkbox">
-        <span>Organize my notes</span>
-        <span>Medium Priority</span>
-        <span>Due: 3 January 2027</span>
-        <button type="button">Edit</button>
-        <button type="button">Delete</button>
-        <div class="task completed"></div>
+        <div class="task-info">
+            <span class="task-name">Practice JavaScript</span>
+            <span class="due-date">Due: 2 January 2027</span>
+        </div>
+        <span class="priority high">High</span>
+        <button type="button" class="edit-btn">Edit</button>
+        <button type="button" class="delete-btn">Delete</button>
+    </div>
+
+    <div class="task">
+        <input type="checkbox">
+        <div class="task-info">
+            <span class="task-name">Organize my notes</span>
+            <span class="due-date">Due: 3 January 2027</span>
+        </div>
+        <span class="priority medium">Medium</span>
+        <button type="button" class="edit-btn">Edit</button>
+        <button type="button" class="delete-btn">Delete</button>
     </div>
 
 </div>
-
-
-</body>
