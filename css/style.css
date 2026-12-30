@@ -1,0 +1,140 @@
+
+/* General page styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    margin: 0;
+    padding: 30px;
+    color: #333;
+}
+
+/* Main heading */
+
+h1 {
+    text-align: center;
+    color: #263b70;
+    font-size: 32px;
+}
+
+p {
+    text-align: center;
+    color: #777;
+}
+
+/* Section headings */
+
+h2, h3 {
+    color: #263b70;
+}
+
+/* Task form */
+
+.task-form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.task-form label {
+    font-weight: bold;
+}
+
+.task-form input,
+.task-form select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Buttons */
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #4169e1;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #263b70;
+}
+
+/* Filter buttons */
+
+.filters {
+    margin-bottom: 20px;
+}
+
+.filters button {
+    margin-right: 8px;
+}
+
+/* Task list */
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Individual task */
+
+.task {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Priority labels */
+
+.priority {
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.low {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.medium {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.high {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* Completed tasks */
+
+.completed span:nth-child(2) {
+    text-decoration: line-through;
+    color: #999;
+}
+
+/* Edit and Delete buttons */
+
+.task button {
+    padding: 8px 12px;
+}
+
+.task button:last-child {
+    background-color: #dc3545;
+}
