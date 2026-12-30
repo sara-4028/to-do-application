@@ -1,140 +1,287 @@
 
-/* General page styling */
+/* PAGE DESIGN */
+
+* {
+    box-sizing: border-box;
+}
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f6fb;
+    background-color: #f1f3fa;
     margin: 0;
-    padding: 30px;
-    color: #333;
+    padding: 40px 20px;
+    color: #252b42;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
-/* Main heading */
+/* HEADINGS */
 
 h1 {
     text-align: center;
-    color: #263b70;
-    font-size: 32px;
+    font-size: 34px;
+    color: #5546c8;
+    margin-bottom: 8px;
 }
 
-p {
+.subtitle {
     text-align: center;
+    color: #888;
+    margin-bottom: 40px;
+}
+
+h2 {
+    font-size: 21px;
+    margin-bottom: 18px;
+    margin-top: 30px;
+}
+
+h3 {
+    font-size: 16px;
     color: #777;
+    margin-top: 25px;
 }
 
-/* Section headings */
-
-h2, h3 {
-    color: #263b70;
-}
-
-/* Task form */
+/* TASK FORM */
 
 .task-form {
     background-color: white;
-    padding: 20px;
-    border-radius: 10px;
-    margin-bottom: 25px;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    flex-wrap: wrap;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding: 25px;
+    border-radius: 15px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr auto;
+    gap: 15px;
+    align-items: end;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
 }
 
-.task-form label {
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input,
+.form-group select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    width: 100%;
+    background-color: #fafafa;
+    font-size: 13px;
+}
+
+/* BUTTONS */
+
+button {
+    border: none;
+    padding: 11px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.add-btn {
+    background-color: #5546c8;
+    color: white;
     font-weight: bold;
 }
 
-.task-form input,
-.task-form select {
-    padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
+.add-btn:hover {
+    background-color: #4032a5;
 }
 
-/* Buttons */
-
-button {
-    padding: 10px 16px;
-    border: none;
-    border-radius: 5px;
-    background-color: #4169e1;
-    color: white;
-    cursor: pointer;
-}
-
-button:hover {
-    background-color: #263b70;
-}
-
-/* Filter buttons */
+/* FILTERS */
 
 .filters {
+    display: flex;
+    gap: 10px;
     margin-bottom: 20px;
 }
 
 .filters button {
-    margin-right: 8px;
+    background-color: white;
+    color: #666;
+    border: 1px solid #e5e5e5;
 }
 
-/* Task list */
+.filters .active-filter {
+    background-color: #5546c8;
+    color: white;
+}
+
+/* TASK LIST */
 
 .task-list {
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 13px;
 }
 
-/* Individual task */
+/* TASK CARDS */
 
 .task {
     background-color: white;
-    padding: 15px;
-    border-radius: 8px;
+    padding: 18px;
+    border-radius: 12px;
     display: flex;
     align-items: center;
     gap: 15px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
 }
 
-/* Priority labels */
+.task input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    accent-color: #5546c8;
+}
+
+.task-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+}
+
+.task-name {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.due-date {
+    font-size: 12px;
+    color: #999;
+}
+
+/* PRIORITY LABELS */
 
 .priority {
-    padding: 5px 10px;
-    border-radius: 15px;
-    font-size: 12px;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
     font-weight: bold;
 }
 
 .low {
-    background-color: #d4edda;
-    color: #155724;
+    background-color: #e0f5e9;
+    color: #21834c;
 }
 
 .medium {
-    background-color: #fff3cd;
-    color: #856404;
+    background-color: #fff1d6;
+    color: #b7791f;
 }
 
 .high {
-    background-color: #f8d7da;
-    color: #721c24;
+    background-color: #ffe1e1;
+    color: #d33a3a;
 }
 
-/* Completed tasks */
+/* COMPLETED TASK */
 
-.completed span:nth-child(2) {
+.completed .task-name {
     text-decoration: line-through;
-    color: #999;
+    color: #aaa;
 }
 
-/* Edit and Delete buttons */
+/* EDIT AND DELETE */
 
-.task button {
-    padding: 8px 12px;
+.edit-btn {
+    background-color: #eeeaff;
+    color: #5546c8;
 }
 
-.task button:last-child {
-    background-color: #dc3545;
+.delete-btn {
+    background-color: #ffe8e8;
+    color: #d33a3a;
+}
+
+.edit-btn:hover {
+    background-color: #ded7ff;
+}
+
+.delete-btn:hover {
+    background-color: #ffd1d1;
+}
+
+/* RESPONSIVE DESIGN */
+
+/* Tablets and smaller laptops */
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 25px 15px;
+    }
+
+    .task-form {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .add-btn {
+        width: 100%;
+    }
+
+    .task {
+        flex-wrap: wrap;
+    }
+
+}
+
+/* Mobile phones */
+@media screen and (max-width: 480px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .task-form {
+        grid-template-columns: 1fr;
+        padding: 18px;
+    }
+
+    .form-group {
+        width: 100%;
+    }
+
+    .filters {
+        flex-wrap: wrap;
+    }
+
+    .filters button {
+        flex: 1;
+        padding: 10px 8px;
+    }
+
+    .task {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 14px;
+    }
+
+    .task-info {
+        min-width: 0;
+        flex: 1;
+    }
+
+    .priority {
+        margin-left: 27px;
+    }
+
+    .task button {
+        padding: 9px 12px;
+    }
+
 }
