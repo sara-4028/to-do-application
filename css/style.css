@@ -1,0 +1,287 @@
+
+/* PAGE DESIGN */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f3fa;
+    margin: 0;
+    padding: 40px 20px;
+    color: #252b42;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* HEADINGS */
+
+h1 {
+    text-align: center;
+    font-size: 34px;
+    color: #5546c8;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #888;
+    margin-bottom: 40px;
+}
+
+h2 {
+    font-size: 21px;
+    margin-bottom: 18px;
+    margin-top: 30px;
+}
+
+h3 {
+    font-size: 16px;
+    color: #777;
+    margin-top: 25px;
+}
+
+/* TASK FORM */
+
+.task-form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr auto;
+    gap: 15px;
+    align-items: end;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input,
+.form-group select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    width: 100%;
+    background-color: #fafafa;
+    font-size: 13px;
+}
+
+/* BUTTONS */
+
+button {
+    border: none;
+    padding: 11px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.add-btn {
+    background-color: #5546c8;
+    color: white;
+    font-weight: bold;
+}
+
+.add-btn:hover {
+    background-color: #4032a5;
+}
+
+/* FILTERS */
+
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filters button {
+    background-color: white;
+    color: #666;
+    border: 1px solid #e5e5e5;
+}
+
+.filters .active-filter {
+    background-color: #5546c8;
+    color: white;
+}
+
+/* TASK LIST */
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+/* TASK CARDS */
+
+.task {
+    background-color: white;
+    padding: 18px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+.task input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    accent-color: #5546c8;
+}
+
+.task-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+}
+
+.task-name {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.due-date {
+    font-size: 12px;
+    color: #999;
+}
+
+/* PRIORITY LABELS */
+
+.priority {
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.low {
+    background-color: #e0f5e9;
+    color: #21834c;
+}
+
+.medium {
+    background-color: #fff1d6;
+    color: #b7791f;
+}
+
+.high {
+    background-color: #ffe1e1;
+    color: #d33a3a;
+}
+
+/* COMPLETED TASK */
+
+.completed .task-name {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+/* EDIT AND DELETE */
+
+.edit-btn {
+    background-color: #eeeaff;
+    color: #5546c8;
+}
+
+.delete-btn {
+    background-color: #ffe8e8;
+    color: #d33a3a;
+}
+
+.edit-btn:hover {
+    background-color: #ded7ff;
+}
+
+.delete-btn:hover {
+    background-color: #ffd1d1;
+}
+
+/* RESPONSIVE DESIGN */
+
+/* Tablets and smaller laptops */
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 25px 15px;
+    }
+
+    .task-form {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .add-btn {
+        width: 100%;
+    }
+
+    .task {
+        flex-wrap: wrap;
+    }
+
+}
+
+/* Mobile phones */
+@media screen and (max-width: 480px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .task-form {
+        grid-template-columns: 1fr;
+        padding: 18px;
+    }
+
+    .form-group {
+        width: 100%;
+    }
+
+    .filters {
+        flex-wrap: wrap;
+    }
+
+    .filters button {
+        flex: 1;
+        padding: 10px 8px;
+    }
+
+    .task {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 14px;
+    }
+
+    .task-info {
+        min-width: 0;
+        flex: 1;
+    }
+
+    .priority {
+        margin-left: 27px;
+    }
+
+    .task button {
+        padding: 9px 12px;
+    }
+
+}
